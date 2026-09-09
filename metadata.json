@@ -1,0 +1,8 @@
+{
+  "name": "CloudStack Multi-Cloud Orchestrator",
+  "description": "Manage and build customized multi-cloud application stacks with automated scaling, failover routing, and seamless zero-downtime deployments across AWS, GCP, Azure, and Cloudflare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
